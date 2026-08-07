@@ -1,4 +1,4 @@
-FROM g1-ros-base-devel:jazzy
+FROM osrf/ros:jazzy-desktop-full
 
 ARG USER=marc
 ARG USER_UID=1000
