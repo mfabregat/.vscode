@@ -43,5 +43,12 @@
             "command": "sudo apt-get update && rosdep update && rosdep install --from-paths src --ignore-src -y",
             "problemMatcher": []
         },
+        {
+            "label": "stop ros2",
+            "detail": "Stop all running ROS 2 processes.",
+            "type": "shell",
+            "command": "pkill -f ros; pkill -f gz; pkill -f gazebo; pkill -f ign; ros2 daemon stop",
+            "problemMatcher": []
+        },
     ]
 }

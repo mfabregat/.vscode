@@ -49,21 +49,7 @@
             "isort": {
                 "combine-as-imports": true,
                 "split-on-trailing-comma": false
-            },
-            "ignore": [
-                "D100", // Missing docstring in public module
-                "D104", // Missing docstring in public package
-                "D107", // Missing docstring in __init__
-                "E121", // Continuation line under-indented
-                "E123", // Closing bracket does not match
-                "E126", // Continuation line over-indented
-                "E226", // Missing whitespace around arithmetic operator
-                "E241", // Multiple spaces after comma
-                "E704", // Multiple statements on one line (def)
-                "W503", // Line break before binary operator
-                "W504", // Line break after binary operator
-                "F401" // Unused import (often common in ROS __init__.py files)
-            ]
+            }
         }
     },
     "search.exclude": {
@@ -112,4 +98,5 @@
     ],
     "ament-task-provider.envSetup": "source /opt/ros/${env:ROS_DISTRO}/setup.bash",
     "ROS2.distro": "${env:ROS_DISTRO}",
+    "github.copilot.chat.codeGeneration.useInstructionFiles": true,
 }
