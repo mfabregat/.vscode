@@ -8,7 +8,7 @@
             "label": "colcon build",
             "detail": "Build workspace (default)",
             "type": "shell",
-            "command": ".vscode/build.sh",
+            "command": "colcon build --symlink-install --cmake-args "-DCMAKE_BUILD_TYPE=RelWithDebInfo" "-DCMAKE_EXPORT_COMPILE_COMMANDS=On"-Wall -Wextra -Wpedantic",
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -19,7 +19,7 @@
             "label": "clean colcon build",
             "detail": "Run the clean target",
             "type": "shell",
-            "command": "sudo rm -fr build install log; sudo py3clean .; .vscode/build.sh",
+            "command": "sudo rm -fr build install log; sudo py3clean .; colcon build --symlink-install --cmake-args "-DCMAKE_BUILD_TYPE=RelWithDebInfo" "-DCMAKE_EXPORT_COMPILE_COMMANDS=On"-Wall -Wextra -Wpedantic",
             "problemMatcher": "$gcc"
         },
         {
