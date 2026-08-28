@@ -1,6 +1,6 @@
 {
     "name": "${localWorkspaceFolderBasename}",
-    "remoteUser": "${localEnv:USER}",
+    "remoteUser": "marc",
     "dockerComposeFile": "./docker-compose.yaml",
     "service": "devcontainer_service",
     "workspaceFolder": "${localWorkspaceFolder}",
