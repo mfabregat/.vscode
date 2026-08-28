@@ -1,4 +1,4 @@
-FROM osrf/ros:jazzy-desktop-full
+FROM osrf/ros:lyrical-desktop-full
 
 ARG USER=marc
 ARG USER_UID=1000
